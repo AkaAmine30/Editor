@@ -1,0 +1,14 @@
+AkaZaa Editor
+Copyright 2026 the AkaZaa Editor contributors
+
+This product is a modified version of HyperFrames
+(https://github.com/heygen-com/hyperframes), Copyright HeyGen,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Changes: rebranded the Studio and CLI as "AkaZaa Editor" (logo, title,
+favicon, help banner, `akazaa` command alias).
+
+Git LFS test fixtures (packages/producer/tests/**: golden videos,
+compiled.html snapshots, media) were not included in this import.
+Fetch them from the upstream HyperFrames repository if you need to run
+the producer regression tests.
